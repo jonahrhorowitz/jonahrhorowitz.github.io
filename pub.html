@@ -14,7 +14,7 @@
 
   <style>
     body {
-      font-family: 'serif', 'TeX Gyre Schola';
+      font-family:"TeX Gyre Schola", serif;
       background: #3b5998;
       color: #ffffff;
       padding: 20px;
@@ -145,6 +145,18 @@
 
   const papers = [
     {
+      title: "Population-Resolved Single-Emitter Spectroscopy",
+      authors: ["Jonah R. Horowitz", "Oliver J. Tye", "Oliver M. Nix", "Shaun Tan", "Hogeun Chang","Ji Hyun Min", "Heejae Chung", "Taehyung Kim", "Moungi G. Bawendi"],
+      journal: "Nature Communications",
+      year: "2026",
+      doi: "10.1038/s41467-026-78155-y",
+      abstract: "The heterogeneity in optically active nanomaterials often hinders efforts to understand their basic photophysics and can limit their use in practical applications. Existing methods have difficulty characterizing single-emitter spectra and optical heterogeneity with accuracy and ease-of-use. Here, we introduce SPICEE (SPectrally Imbalanced Correlations from Ensemble Emission), a photon-correlation technique that automatically samples an ensemble to recover statistical trends in the single-particle spectra. Analytical derivations, numerical modeling, and experiments on a solution ensemble of emitters validate the technique. We apply SPICEE to blue-emitting ZnSeTe semiconductor nanocrystals relevant to display applications and find that the ensemble’s low color purity is primarily caused by a small subpopulation of nanocrystals with a distinct emission mechanism. This work demonstrates SPICEE to be an efficient and powerful tool for analyzing nanoscale systems."
+      , affiliation: "MIT",
+      arxiv: "https://arxiv.org/abs/2602.02757",
+      openData: "https://zenodo.org/records/21923411"
+      , type: "journal"
+  },
+    {
       title: "Challenges of II-VI and III-V Blue Quantum Dot Light-Emitting Diodes",
       authors: ["Shaun Tan", "Jonah R. Horowitz", "Oliver J. Tye", "Moungi G. Bawendi"],
       journal: "Advanced Materials",
@@ -156,7 +168,6 @@
   },
 
 
-
     {
       title: "Oxygen Vacancy Formation in ZnSeTe Blue Quantum Dot Light-Emitting Diodes",
       authors: ["Shaun Tan", "Sujin Park", "Seung-Gu Choi", "Oliver J. Tye", "Ruiqi Zhang", "Jonah R. Horowitz", "Tanguy Terlier", "Heejae Chung", "Vladimir Bulović", "Jeonghun Kwak", "Jin-Wook Lee", "Taehyung Kim", "Moungi G. Bawendi"],
@@ -165,12 +176,10 @@
       doi: "10.1021/jacs.5c13973",
       abstract: "Recent advancements have led to the development of bright and heavy metal-free blue-emitting quantum dot light-emitting diodes (QLEDs). However, consensus understanding of their distinct photophysical and electroluminescent dynamics remains elusive. This work correlates the chemical and electronic changes occurring in a QLED during operation using depth-resolved and operando techniques. The results indicate that oxygen vacancies form in the ZnMgO layer during operation, with important implications on the charge injection and electrochemical dynamics. Taken together, the results suggest a causal relationship between oxygen vacancy formation and operational degradation of the blue-emitting ZnSeTe-based QLEDs."  
       , affiliation: "MIT",
-      arxiv: "https://arxiv.org/abs/2509.12598" // <-- arXiv link
+      arxiv: "https://arxiv.org/abs/2509.12598"
       , type: "journal"
 
-      }
-
-      ,
+      },
 
     {
       title: "Third-order photon correlations extract single-nanocrystal multiexciton properties in solution",
@@ -180,95 +189,93 @@
       doi: "10.1364/OE.564578",
       abstract: "Colloidal semiconductor nanocrystals are considered promising materials for high-flux optical applications, including lasing, light-emitting diodes, biological imaging, and quantum optics. In high-flux applications, multiexcitons can significantly contribute to emission, influencing its brightness, spectral purity, and kinetics. As a result, understanding and controlling multiexciton emission in colloidal nanocrystal materials is of the utmost importance. In the past, single-nanocrystal photon correlation methods have been applied to understand biexciton and triexciton efficiencies, lifetimes, and spectra. While powerful, such methods suffer from user selection bias and require stable emission from single nanocrystals. To compensate for this shortcoming, second-order correlation methods were developed to extract sample-averaged biexciton properties from a solution of nanocrystals. Until now, however, the analogous third-order solution photon correlation methods remained unexplored. In this work, we present a pair of third-order photon correlation techniques to obtain the sample-averaged single-nanocrystal triexciton quantum yield and lifetime in a solution-phase experiment. These techniques derive from the relationship between the Poisson probability of nanocrystal photon absorption and the intrinsic probability of nanocrystal photon emission. We validate the theoretical background of these techniques by creating a numerical model to simulate the diffusion and emission of many nanocrystals in solution. Our simulations confirm that the average triexciton quantum yield and triexciton lifetime can be extracted from a solution of nanocrystals. These techniques will enable researchers to gain a better understanding of the fundamental multiexciton properties of colloidal nanocrystals."
       , affiliation: "MIT"  ,
-      dryad: "https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x1z"
+      openData: "https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x1z"
       , type: "journal"
 
-  },
-
-
-  {
-      title: "Accelerating the measurement of time-resolved emission line shapes with a denoising neural network",
-      authors: ["Oliver J. Tye", "Jonah R. Horowitz", "Weiwei Sun", "Chantalle J. Krajewska", "David B. Berkinsky", "Andrew H. Proppe", "Moungi G. Bawendi"],
-      journal: "Physical Review B",
-      year: "2025",
-      doi: "10.1103/PhysRevB.111.035425",
-      abstract: "Single coherent photons on demand are essential inputs for many applications of quantum optics, including for linear optical quantum computing. One critical parameter when assessing the potential of a material to emit coherent single photons is the homogeneous linewidth, the measurement of which is often obscured by fast spectral fluctuations. Photon correlation Fourier spectroscopy (PCFS) provides a more accurate measurement of the homogeneous emission linewidth than traditional techniques by probing the system on timescales faster than spectral diffusion. However, PCFS is limited by the long integration times it requires, restricting its use to only the most stable materials and making it difficult to study large numbers of emitters within these select samples. Our group previously developed a machine-learning (ML) algorithm to denoise PCFS signals which showed promise on a single experimental dataset but was difficult to further validate. Here, we demonstrate the use of a similar ML model to accelerate PCFS experiments by an order of magnitude and verify its accuracy on a statistical number of samples. We use 10% of the photon stream from full PCFS experiments to replicate shorter measurements, resulting in data with prohibitively high levels of noise. By employing a denoising autoencoder neural network, we extract the underlying signal from the noisy truncated measurements and unambiguously verify the results of the reconstructions through direct comparison with the original experiments. We confirm the generalization of the ML treatment through application to >80 experiments from multiple samples including CsPbB⁢r<sub>3</sub> and InP/ZnSe/ZnS nanocrystals. The large-scale verification of the ML reconstructions enables confident use of ML to accelerate future PCFS experiments up to 10×, enhancing the practical capabilities of this technique and further promoting the application of ML to other spectroscopic methods."
-      , affiliation: "MIT"
-      , type: "journal"
-
-  },
-
-
-  {
-      title: "Tuning Intermolecular Interactions for Chiral Analysis: The Microwave Spectra and Molecular Structures of the Chiral Tag Candidates cis- and trans-2-Fluoro-3-(trifluoromethyl)oxirane and Their Gas-Phase Heterodimers with the Argon Atom",
-      authors: ["Helen O. Leung", "Mark D. Marshall", "Jordan M. Aucoin", "Jonah R. Horowitz"],
-      journal: "The Journal of Physical Chemistry A",
-      year: "2024",
-      doi: "10.1021/acs.jpca.4c05830",
-      abstract: "The cis and trans isomers of the chiral tagging candidate molecule, 2-fluoro-3-(trifluoromethyl)oxirane, as well as the lowest energy gas-phase heterodimer of each with the argon atom, are characterized via quantum chemistry calculations and microwave rotational spectroscopy from 5 to 18 GHz and their ground state, vibrationally averaged structures, are determined. Apart from the cis/trans nature of the ring substitution and small differences in the dihedral angle specifying the rotation of the trifluoromethyl group, the two oxirane molecules and their respective argon complexes each have remarkable structural similarity. In contrast, the binding mode of argon to the oxirane, while similar for the two complexes here, is distinct from those modes observed in previous argon-fluorooxirane species. The ability to tune the preferred mode of binding with differing levels of fluorine substitution may prove advantageous in applications of chiral tagging to a wide variety of analytes."    
-      , affiliation: "Amherst"
-      , type: "journal"
-  },
-
-  {
-      title: "Highly stable and pure single-photon emission with 250 ps optical coherence times in InP colloidal quantum dots",
-      authors: ["Andrew H. Proppe", "David B. Berkinsky", "Hua Zhu", "Tara Šverko", "Alexander E. K. Kaplan", 
-              "Jonah R. Horowitz", "Taehyung Kim", "Heejae Chung", "Shinae Jung", "Moungi G. Bawendi"],
-      journal: "Nature Nanotechnology",
-      year: "2023",
-      doi: "10.1038/s41565-023-01432-0",
-      abstract: "Quantum photonic technologies such as quantum communication, sensing or computation require efficient, stable and pure single-photon sources. Epitaxial quantum dots (QDs) have been made capable of on-demand photon generation with high purity, indistinguishability and brightness, although they require precise fabrication and face challenges in scalability. By contrast, colloidal QDs are batch synthesized in solution but typically have broader linewidths, low single-photon purities and unstable emission. Here we demonstrate spectrally stable, pure and narrow-linewidth single-photon emission from InP/ZnSe/ZnS colloidal QDs. Using photon correlation Fourier spectroscopy, we observe single-dot linewidths as narrow as ~5 µeV at 4 K, giving a lower-bounded optical coherence time, T2, of ~250 ps. These dots exhibit minimal spectral diffusion on timescales of microseconds to minutes, and narrow linewidths are maintained on timescales up to 50 ms, orders of magnitude longer than other colloidal systems. Moreover, these InP/ZnSe/ZnS dots have single-photon purities g(2)(τ = 0) of 0.077–0.086 in the absence of spectral filtering. This work demonstrates the potential of heavy-metal-free InP-based QDs as spectrally stable sources of single photons. "
-      , affiliation: "MIT",
-      dryad: "https://zenodo.org/records/7884365"
-      , type: "journal"
-
-  },
-
-
-  {
-      title: "The microwave spectra and molecular structures of (E)-1-chloro-1, 2-difluoroethylene and its complex with the argon atom",
-      authors: ["Helen O. Leung", "Mark D. Marshall", "Aaron T. Bozzi", "Jonah R. Horowitz", "Andres C. Niño", 
-              "Hannah K. Tandon", "Leonard Yoon"],
-      journal: "Journal of Molecular Spectroscopy",
-      year: "2021",
-      doi: "10.1016/j.jms.2021.111520",
-      abstract: "The microwave spectra of four isotopologues of (E)-1-chloro-1,2-difluoroethylene, and additionally, the spectra of two isotopologues of the complex formed between argon and (E)-1-chloro-1,2-difluoroethylene are obtained in the 5.6–18.1 GHz region using broadband chirped pulse Fourier transform microwave spectroscopy. The argon atom is determined to occupy a position out of the symmetry plane of the haloethylene where it can interact most strongly with the fluorine atom and the chlorine atom located geminal to each other as well as the π electron density at the end of the double bond on carbon atom C-1. As in the previously studied argon-2-chloro-1,1-difluoroethylene complex, the argon atom interacts most strongly with a fluorine atom and the chlorine atom regardless of whether they are located geminal or cis to each other."
-      , affiliation: "Amherst"
-      , type: "journal"
-  },
-
-
-  {
-      title: "The microwave spectrum and molecular structure of the gas-phase heterodimer formed between argon and glycidol",
-      authors: ["Helen O. Leung", "Mark D. Marshall","Jonah R. Horowitz", "Devon J. Stuart"],
-      journal: "Journal of Molecular Spectroscopy",
-      year: "2021",
-      doi: "10.1016/j.jms.2021.111520",
-      abstract: "The microwave rotational spectrum of the gas-phase heterodimer formed between glycidol and the argon atom is measured from 5.6 to 18.1 GHz. Despite the existence of two low energy conformers for the glycidol molecule, the spectrum of only one argon-glycidol complex is observed, corresponding to the global minimum energy structure. Higher energy isomers, and indeed less abundant isotopologues of the observed species, are presumably not produced with sufficient number density to be detected under the conditions of the experiment. The spectroscopic constants obtained from the analysis of the spectrum are combined with ab initio quantum chemistry predictions for the dipole moment components to determine the structure of the lowest energy arrangement for argon-glycidol. This structure is compared with those previously observed for the argon complexes of analogous fluoromethyloxirane molecules."    , affiliation: "Amherst",
-      type: "journal"
-  },
-
-  {
-      title: "The Microwave Spectra And Molecular Structures Of The Chiral Tagging Candidate Cis-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane And Its Gas Phase Heterodimer With The Argon Atom",
-      authors: ["Jonah R. Horowitz, Helen O. Leung, Mark D. Marshall"],
-      journal: "Proceedings of the International Symposium on Molecular Spectroscopy",
-      year: "2022",
-      doi: "10.15278/isms.2022.TE06",
-      abstract: "We are exploring how argon binding to substituted oxiranes, which have potential applications as chiral tags, is modulated by varying the identity of the substituents on the epoxy ring. Previously studied systems generally showed close contacts primarily to atoms contained in the ring. However, for complexes with cis-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane (cFTFO) multiple minima with similar energies are predicted by quantum chemistry calculations including some with significant interactions between the argon atom and substituents on the oxirane. Analysis of the rotational spectra obtained using chirped pulse Fourier transform microwave spectroscopy for four isotopologues of Ar-cFTFO reveals that the argon atom binds to the back of the ring; very different from Ar-3, 3, 3-trifluoro-1, 2-epoxypropane (Ar-TFO) and Ar-3, 3-difluoro-1, 2-epoxypropane, but similar to Ar-trans-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane. The utility of cFTFO in chiral analysis is explored via quantum chemistry calculations on the TFO-cFTFO heterodimer and progress on the observation and analysis of the two diastereomeric forms of this species will be reported."
-      , affiliation: "Amherst",
-      type: "conference"
   },
 
     {
-      title: "Single-Nanocrystal Emission Spectra from an Ensemble",
-      authors: ["Jonah Horowitz, Oliver Tye, Oliver Nix, Shaun Tan, Hogeun Chang, Ji Hyun Min, Taehyung Kim, Moungi Bawendi"],
-      journal: "Proceedings of MATSUS Spring 2026 Conference",
-      year: "2026",
-      doi: "10.29363/nanoge.matsusspring.2026.398",
-      abstract: "The fluorescence spectra of individual semiconductor nanocrystals (NCs) can inform on key physical properties such as the emission pathway and dephasing mechanisms. However, structural variations between individual particles broaden the ensemble fluorescence spectrum. This broadening obscures the single-NC lineshape and complicates efforts to understand key photo-physics. Practically, understanding the degree of optical heterogeneity within a sample also benefits efforts to use NC materials in light-emitting diodes (LEDs) and lasing. Today, the standard technique for the determination of single-NC emission properties and optical heterogeneity is single-NC spectroscopy. While powerful, this approach can suffer from user selection bias and low statistical significance. In addition, single-NC measurements typically require very photostable samples. To address these deficiencies, we introduce a novel photon-correlation technique that extracts single-NC emission spectra from a solution ensemble with high statistical rigor. Unlike other ensemble-level photon-correlation or nonlinear techniques, our method is able to accurately resolve asymmetric spectra and identify sub-populations of emitters. In this work, we first derive the theoretical connection between the measured intensity fluctuations and the single-NC spectrum. Next, we computationally model the experiment as a proof of concept. Then we construct the experimental optical setup and apply the measurement to a solution ensemble of red-emitting InP/ZnSe/ZnS NCs. Our measurement reveals a high degree of optical heterogeneity in the sample. Comparison of these results with other single-NC measurements provides experimental verification of our new technique. Finally, we use the new method to analyze a sample of lightly doped ZnSeTe/ZnSe/ZnS NCs, a candidate material for blue quantum dot LEDs. We observe the presence of multiple spectral populations within the ZnSeTe ensemble, which we attribute to separate distributions of excitonic and trapped emitters. Our results will inform future synthetic efforts to optimize ZnSeTe NCs for commercial displays. More broadly, our results highlight the ability of the new technique to efficiently and accurately characterize samples of nanoscale emitters."
-      , affiliation: "MIT",
-      type: "conference"
-  }
+        title: "Accelerating the measurement of time-resolved emission line shapes with a denoising neural network",
+        authors: ["Oliver J. Tye", "Jonah R. Horowitz", "Weiwei Sun", "Chantalle J. Krajewska", "David B. Berkinsky", "Andrew H. Proppe", "Moungi G. Bawendi"],
+        journal: "Physical Review B",
+        year: "2025",
+        doi: "10.1103/PhysRevB.111.035425",
+        abstract: "Single coherent photons on demand are essential inputs for many applications of quantum optics, including for linear optical quantum computing. One critical parameter when assessing the potential of a material to emit coherent single photons is the homogeneous linewidth, the measurement of which is often obscured by fast spectral fluctuations. Photon correlation Fourier spectroscopy (PCFS) provides a more accurate measurement of the homogeneous emission linewidth than traditional techniques by probing the system on timescales faster than spectral diffusion. However, PCFS is limited by the long integration times it requires, restricting its use to only the most stable materials and making it difficult to study large numbers of emitters within these select samples. Our group previously developed a machine-learning (ML) algorithm to denoise PCFS signals which showed promise on a single experimental dataset but was difficult to further validate. Here, we demonstrate the use of a similar ML model to accelerate PCFS experiments by an order of magnitude and verify its accuracy on a statistical number of samples. We use 10% of the photon stream from full PCFS experiments to replicate shorter measurements, resulting in data with prohibitively high levels of noise. By employing a denoising autoencoder neural network, we extract the underlying signal from the noisy truncated measurements and unambiguously verify the results of the reconstructions through direct comparison with the original experiments. We confirm the generalization of the ML treatment through application to >80 experiments from multiple samples including CsPbB⁢r<sub>3</sub> and InP/ZnSe/ZnS nanocrystals. The large-scale verification of the ML reconstructions enables confident use of ML to accelerate future PCFS experiments up to 10×, enhancing the practical capabilities of this technique and further promoting the application of ML to other spectroscopic methods."
+        , affiliation: "MIT"
+        , type: "journal"
+
+    },
+
+    {
+        title: "Tuning Intermolecular Interactions for Chiral Analysis: The Microwave Spectra and Molecular Structures of the Chiral Tag Candidates cis- and trans-2-Fluoro-3-(trifluoromethyl)oxirane and Their Gas-Phase Heterodimers with the Argon Atom",
+        authors: ["Helen O. Leung", "Mark D. Marshall", "Jordan M. Aucoin", "Jonah R. Horowitz"],
+        journal: "The Journal of Physical Chemistry A",
+        year: "2024",
+        doi: "10.1021/acs.jpca.4c05830",
+        abstract: "The cis and trans isomers of the chiral tagging candidate molecule, 2-fluoro-3-(trifluoromethyl)oxirane, as well as the lowest energy gas-phase heterodimer of each with the argon atom, are characterized via quantum chemistry calculations and microwave rotational spectroscopy from 5 to 18 GHz and their ground state, vibrationally averaged structures, are determined. Apart from the cis/trans nature of the ring substitution and small differences in the dihedral angle specifying the rotation of the trifluoromethyl group, the two oxirane molecules and their respective argon complexes each have remarkable structural similarity. In contrast, the binding mode of argon to the oxirane, while similar for the two complexes here, is distinct from those modes observed in previous argon-fluorooxirane species. The ability to tune the preferred mode of binding with differing levels of fluorine substitution may prove advantageous in applications of chiral tagging to a wide variety of analytes."
+        , affiliation: "Amherst"
+        , type: "journal"
+    },
+
+    {
+        title: "Highly stable and pure single-photon emission with 250 ps optical coherence times in InP colloidal quantum dots",
+        authors: ["Andrew H. Proppe", "David B. Berkinsky", "Hua Zhu", "Tara Šverko", "Alexander E. K. Kaplan",
+                "Jonah R. Horowitz", "Taehyung Kim", "Heejae Chung", "Shinae Jung", "Moungi G. Bawendi"],
+        journal: "Nature Nanotechnology",
+        year: "2023",
+        doi: "10.1038/s41565-023-01432-0",
+        abstract: "Quantum photonic technologies such as quantum communication, sensing or computation require efficient, stable and pure single-photon sources. Epitaxial quantum dots (QDs) have been made capable of on-demand photon generation with high purity, indistinguishability and brightness, although they require precise fabrication and face challenges in scalability. By contrast, colloidal QDs are batch synthesized in solution but typically have broader linewidths, low single-photon purities and unstable emission. Here we demonstrate spectrally stable, pure and narrow-linewidth single-photon emission from InP/ZnSe/ZnS colloidal QDs. Using photon correlation Fourier spectroscopy, we observe single-dot linewidths as narrow as ~5 µeV at 4 K, giving a lower-bounded optical coherence time, T2, of ~250 ps. These dots exhibit minimal spectral diffusion on timescales of microseconds to minutes, and narrow linewidths are maintained on timescales up to 50 ms, orders of magnitude longer than other colloidal systems. Moreover, these InP/ZnSe/ZnS dots have single-photon purities g(2)(τ = 0) of 0.077–0.086 in the absence of spectral filtering. This work demonstrates the potential of heavy-metal-free InP-based QDs as spectrally stable sources of single photons. "
+        , affiliation: "MIT",
+        openData: "https://zenodo.org/records/7884365"
+        , type: "journal"
+
+    },
+
+
+    {
+        title: "The microwave spectra and molecular structures of (E)-1-chloro-1, 2-difluoroethylene and its complex with the argon atom",
+        authors: ["Helen O. Leung", "Mark D. Marshall", "Aaron T. Bozzi", "Jonah R. Horowitz", "Andres C. Niño",
+                "Hannah K. Tandon", "Leonard Yoon"],
+        journal: "Journal of Molecular Spectroscopy",
+        year: "2021",
+        doi: "10.1016/j.jms.2021.111520",
+        abstract: "The microwave spectra of four isotopologues of (E)-1-chloro-1,2-difluoroethylene, and additionally, the spectra of two isotopologues of the complex formed between argon and (E)-1-chloro-1,2-difluoroethylene are obtained in the 5.6–18.1 GHz region using broadband chirped pulse Fourier transform microwave spectroscopy. The argon atom is determined to occupy a position out of the symmetry plane of the haloethylene where it can interact most strongly with the fluorine atom and the chlorine atom located geminal to each other as well as the π electron density at the end of the double bond on carbon atom C-1. As in the previously studied argon-2-chloro-1,1-difluoroethylene complex, the argon atom interacts most strongly with a fluorine atom and the chlorine atom regardless of whether they are located geminal or cis to each other."
+        , affiliation: "Amherst"
+        , type: "journal"
+    },
+
+
+    {
+        title: "The microwave spectrum and molecular structure of the gas-phase heterodimer formed between argon and glycidol",
+        authors: ["Helen O. Leung", "Mark D. Marshall","Jonah R. Horowitz", "Devon J. Stuart"],
+        journal: "Journal of Molecular Spectroscopy",
+        year: "2021",
+        doi: "10.1016/j.jms.2020.111407",
+        abstract: "The microwave rotational spectrum of the gas-phase heterodimer formed between glycidol and the argon atom is measured from 5.6 to 18.1 GHz. Despite the existence of two low energy conformers for the glycidol molecule, the spectrum of only one argon-glycidol complex is observed, corresponding to the global minimum energy structure. Higher energy isomers, and indeed less abundant isotopologues of the observed species, are presumably not produced with sufficient number density to be detected under the conditions of the experiment. The spectroscopic constants obtained from the analysis of the spectrum are combined with ab initio quantum chemistry predictions for the dipole moment components to determine the structure of the lowest energy arrangement for argon-glycidol. This structure is compared with those previously observed for the argon complexes of analogous fluoromethyloxirane molecules."    , affiliation: "Amherst",
+        type: "journal"
+    },
+
+    {
+        title: "The Microwave Spectra And Molecular Structures Of The Chiral Tagging Candidate Cis-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane And Its Gas Phase Heterodimer With The Argon Atom",
+        authors: ["Jonah R. Horowitz", "Helen O. Leung", "Mark D. Marshall"],
+        journal: "Proceedings of the International Symposium on Molecular Spectroscopy",
+        year: "2022",
+        doi: "10.15278/isms.2022.TE06",
+        abstract: "We are exploring how argon binding to substituted oxiranes, which have potential applications as chiral tags, is modulated by varying the identity of the substituents on the epoxy ring. Previously studied systems generally showed close contacts primarily to atoms contained in the ring. However, for complexes with cis-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane (cFTFO) multiple minima with similar energies are predicted by quantum chemistry calculations including some with significant interactions between the argon atom and substituents on the oxirane. Analysis of the rotational spectra obtained using chirped pulse Fourier transform microwave spectroscopy for four isotopologues of Ar-cFTFO reveals that the argon atom binds to the back of the ring; very different from Ar-3, 3, 3-trifluoro-1, 2-epoxypropane (Ar-TFO) and Ar-3, 3-difluoro-1, 2-epoxypropane, but similar to Ar-trans-1, 3, 3, 3-tetrafluoro-1, 2-epoxypropane. The utility of cFTFO in chiral analysis is explored via quantum chemistry calculations on the TFO-cFTFO heterodimer and progress on the observation and analysis of the two diastereomeric forms of this species will be reported."
+        , affiliation: "Amherst",
+        type: "conference"
+    },
+
+      {
+        title: "Single-Nanocrystal Emission Spectra from an Ensemble",
+        authors: ["Jonah Horowitz", "Oliver Tye", "Oliver Nix", "Shaun Tan", "Hogeun Chang", "Ji Hyun Min", "Taehyung Kim", "Moungi Bawendi"],
+        journal: "Proceedings of MATSUS Spring 2026 Conference",
+        year: "2026",
+        doi: "10.29363/nanoge.matsusspring.2026.398",
+        abstract: "The fluorescence spectra of individual semiconductor nanocrystals (NCs) can inform on key physical properties such as the emission pathway and dephasing mechanisms. However, structural variations between individual particles broaden the ensemble fluorescence spectrum. This broadening obscures the single-NC lineshape and complicates efforts to understand key photo-physics. Practically, understanding the degree of optical heterogeneity within a sample also benefits efforts to use NC materials in light-emitting diodes (LEDs) and lasing. Today, the standard technique for the determination of single-NC emission properties and optical heterogeneity is single-NC spectroscopy. While powerful, this approach can suffer from user selection bias and low statistical significance. In addition, single-NC measurements typically require very photostable samples. To address these deficiencies, we introduce a novel photon-correlation technique that extracts single-NC emission spectra from a solution ensemble with high statistical rigor. Unlike other ensemble-level photon-correlation or nonlinear techniques, our method is able to accurately resolve asymmetric spectra and identify sub-populations of emitters. In this work, we first derive the theoretical connection between the measured intensity fluctuations and the single-NC spectrum. Next, we computationally model the experiment as a proof of concept. Then we construct the experimental optical setup and apply the measurement to a solution ensemble of red-emitting InP/ZnSe/ZnS NCs. Our measurement reveals a high degree of optical heterogeneity in the sample. Comparison of these results with other single-NC measurements provides experimental verification of our new technique. Finally, we use the new method to analyze a sample of lightly doped ZnSeTe/ZnSe/ZnS NCs, a candidate material for blue quantum dot LEDs. We observe the presence of multiple spectral populations within the ZnSeTe ensemble, which we attribute to separate distributions of excitonic and trapped emitters. Our results will inform future synthetic efforts to optimize ZnSeTe NCs for commercial displays. More broadly, our results highlight the ability of the new technique to efficiently and accurately characterize samples of nanoscale emitters."
+        , affiliation: "MIT",
+        type: "conference"
+    }
 
 
   ];
@@ -305,15 +312,15 @@
     const article = document.createElement("div");
     article.className = "pub-item";
 
-    const dryadLink = paper.dryad ? ` | <span class="dataset"><a href="${paper.dryad}" target="_blank" rel="noopener noreferrer">Paper data</a></span>` : "";
-    const arxivLink = paper.arxiv ? ` | <span class="dataset"><a href="${paper.arxiv}" target="_blank" rel="noopener noreferrer">Arxiv</a></span>` : "";
+    const openDataLink = paper.openData ? ` | <span class="dataset"><a href="${paper.openData}" target="_blank" rel="noopener noreferrer">Paper data</a></span>` : "";
+    const arxivLink = paper.arxiv ? ` | <span class="dataset"><a href="${paper.arxiv}" target="_blank" rel="noopener noreferrer">arXiv</a></span>` : "";
 
     // For patents, show patent number instead of DOI/journal
     let detailsHTML;
     if (paper.type === "patent") {
       detailsHTML = `<span class="journal">Patent</span> | <span class="year">${paper.year}</span> | <span class="doi"><a href="${paper.patentURL}" target="_blank">${paper.patentNumber}</a></span>`;
     } else {
-      detailsHTML = `<span class="journal">${paper.journal}</span> | <span class="year">${paper.year}</span> | <span class="doi"><a href="https://doi.org/${paper.doi}" target="_blank" rel="noopener noreferrer">${paper.doi}</a></span>${dryadLink}${arxivLink}`;
+      detailsHTML = `<span class="journal">${paper.journal}</span> | <span class="year">${paper.year}</span> | <span class="doi"><a href="https://doi.org/${paper.doi}" target="_blank" rel="noopener noreferrer">${paper.doi}</a></span>${openDataLink}${arxivLink}`;
     }
 
     article.innerHTML = `
@@ -360,7 +367,7 @@
   renderSection("Amherst");
 
   // Generate JSON-LD
-  papers.forEach((p, i) => {
+papers.forEach((p, i) => {
     let entry = {};
     if (p.type === "patent") {
       entry = {
@@ -377,10 +384,10 @@
         "@type": "ScholarlyArticle",
         "position": i + 1,
         "name": p.title,
-        "author": p.authors.map(a => 
+        "author": p.authors.map(a =>
           a === "Jonah R. Horowitz"
-          ? { 
-              "@type": "Person", 
+          ? {
+              "@type": "Person",
               "name": a,
               "sameAs": [
                 "https://orcid.org/0000-0002-8584-1751",
@@ -388,11 +395,11 @@
                 "https://www.researchgate.net/profile/Jonah-Horowitz",
                 "https://www.linkedin.com/in/jonah-horowitz-3933051b9/",
                 "https://github.com/jonahrhorowitz"
-              ], 
+              ],
               "affiliation": p.affiliation === "MIT"
                 ? { "@type": "Organization", "name": "Massachusetts Institute of Technology" }
                 : { "@type": "Organization", "name": "Amherst College" }
-            } 
+            }
           : { "@type": "Person", "name": a }
         ),
         "isPartOf": { "@type": "Periodical", "name": p.journal },
@@ -400,7 +407,13 @@
         "identifier": p.doi,
         "url": p.doi ? `https://doi.org/${p.doi}` : undefined,
         "abstract": p.abstract,
-        ...(p.dryad ? { "sameAs": p.dryad } : {}),
+        ...(p.openData ? {
+          "distribution": [{
+            "@type": "DataDownload",
+            "contentUrl": p.openData,
+            "name": "Paper data"
+          }]
+        } : {}),
         ...(p.arxiv ? { "sameAs": p.arxiv } : {})
       };
     }
